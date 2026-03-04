@@ -122,12 +122,12 @@ yesBtn.addEventListener('click', () => {
         // First time saying yes without clicking No
         mainMessage = "I love you sooo Much!!! ❤️";
         subMessage = "You've stolen my heart completely!!! 🥰💖<br><br>But itni pyaari ladki aur itni jaldi haan?<br>Thoda aur nakhre karke mujhe tarpaao na! 🥰✨";
-        imageUrl = "assets/nakhre.jpeg";
+        imageUrl = "assets/loveyou.jpeg";
     } else {
         // Said yes after clicking No
-        mainMessage = "Oyeee gammu you are love literally 💕";
+        mainMessage = "Oyeee  you are love literally 💕";
         subMessage = "No please don't say much... I'm falling...<br>Just few inches to touch the ground 🥰<br><br>I love you so much!! ❤️<br>You are my everything, my joy, my forever.<br>Every moment with you is a memory I'll cherish forever,<br>and my heart beats only for you 💖🌹";
-        imageUrl = "assets/main.jpg";
+        imageUrl = "assets/lovee.jpg";
     }
     
     document.body.innerHTML = `
